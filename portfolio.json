@@ -42,16 +42,13 @@
     "client": "SWR Symphonieorchester",
     "image_urls": [
       "https://raw.githubusercontent.com/zscorenotes/zscore-content/main/images/1771453290026-1wfc8sux4dd.png",
-      "https://raw.githubusercontent.com/zscorenotes/zscore-content/main/images/1758993893211-fde3tj8c9a.jpg",
-      "https://raw.githubusercontent.com/zscorenotes/zscore-content/main/images/1758993904980-kt604i5dkbj.jpg",
-      "https://raw.githubusercontent.com/zscorenotes/zscore-content/main/images/1758993917751-ac7aeh1inle.jpg",
-      "https://raw.githubusercontent.com/zscorenotes/zscore-content/main/images/1759052767831-r7i7io10fv.jpg"
+      ""
     ],
     "content_blocks": [],
     "id": "portfolio_1758970238402_gr6lx1qcq",
     "order": 20,
     "created_at": "2025-09-27T10:50:38.402Z",
-    "updated_at": "2026-02-22T00:43:46.823Z",
+    "updated_at": "2026-12-14T16:17:56.487Z",
     "composer": "Laure M. Hiendl",
     "project_type": [
       "score_engraving",
